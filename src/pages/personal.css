@@ -1,0 +1,59 @@
+.personal__intro {
+  max-width: 680px;
+  margin-bottom: var(--space-4);
+}
+
+.personal__subhead {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-lg);
+  color: var(--gold);
+  margin-bottom: var(--space-3);
+}
+
+.personal__hobby-card {
+  padding: var(--space-3);
+}
+
+.personal__hobby-card h3 {
+  font-size: var(--fs-md);
+  margin-bottom: 0.4rem;
+}
+
+.personal__hobby-card p {
+  font-size: var(--fs-sm);
+  margin: 0;
+}
+
+.personal__facts {
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+}
+
+.personal__facts h3 {
+  font-size: var(--fs-md);
+  margin-bottom: var(--space-2);
+}
+
+.personal__facts ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.personal__hobby-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-inset);
+  color: var(--gold);
+  margin-bottom: var(--space-2);
+}

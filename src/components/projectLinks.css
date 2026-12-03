@@ -1,0 +1,32 @@
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.project-links--stacked {
+  flex-direction: column;
+}
+
+.project-links .project-links__btn {
+  padding: 0.6rem 1rem;
+  font-size: var(--fs-xs);
+  justify-content: center;
+}
+
+.project-links--stacked .project-links__btn {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: var(--fs-sm);
+}
+
+.project-links__btn--soon {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.project-links__btn--soon:hover {
+  transform: none;
+  border-color: var(--surface-border);
+  color: var(--text-primary);
+}

@@ -1,0 +1,327 @@
+// =====================================================================
+// PROJECTS
+// group:   'management' | 'software' | 'academic'  (used by the filter)
+// current: true  -> shown in "Currently working on" on the Home page
+// demoUrl: '' = show a "Demo coming soon" button (TODO: add the link)
+//          null = hide the demo button (nothing to demo)
+// repoUrl: '' = the GitHub button links to your GitHub profile for now
+//          null = hide the GitHub button (no public code)
+// Any field left as '' or [] is simply not shown on the detail page.
+// =====================================================================
+
+export const projects = [
+  {
+    slug: 'nettoon',
+    title: 'Nettoon: A Global Animation Platform',
+    group: 'management',
+    category: 'Program Management',
+    status: 'In progress',
+    current: true,
+    image: '/images/nettoon.svg',
+    summary:
+      'An animation and entertainment platform where creators publish and distribute their work and audiences discover and watch it. I coordinate the programme as Program Manager and COO.',
+    role: 'Project Manager / COO',
+    duration: '1 year 3 months',
+    team: '20+ members',
+    stack: ['Scrum', 'Jira', 'Microsoft Project', 'Microsoft Teams'],
+    metric: { value: '20+', label: 'team members coordinated' },
+    demoUrl: 'https://nettoon.co/', 
+    repoUrl: 'https://github.com/Nettoon', 
+    overview: [
+      'Nettoon is an animation and entertainment platform designed to give animation creators a space to publish and distribute their content, while letting audiences discover and watch animations.',
+      'As Program Manager and COO I run the delivery side: planning the work in sprints, coordinating more than twenty contributors, and keeping development, testing, deployment and creator onboarding moving together.',
+    ],
+    responsibilities: [
+      'Coordinating developers and other project contributors.',
+      'Overseeing sprint planning, execution and reviews.',
+      'Tracking development progress against project timelines.',
+      'Monitoring deliverables, milestones and dependencies.',
+      'Coordinating backend development, testing and deployment activities.',
+      'Supporting creator onboarding and platform growth.',
+      'Identifying project risks and coordinating their resolution.',
+      'Facilitating communication between different teams.',
+    ],
+    features: [],
+    phases: [],
+    demonstrates: [
+      'Agile and Scrum implementation',
+      'Sprint management',
+      'Cross-functional team coordination',
+      'Risk and progress monitoring',
+      'Project scheduling and delivery management',
+    ],
+    statusNote:
+      'Backend development is nearing completion, with cloud deployment, internal testing and creator onboarding moving forward.',
+    problem: '',
+    approach: '',
+    result: '',
+    lessons: [],
+  },
+  {
+    slug: 'oyu-creatives',
+    title: 'Oyu Creatives',
+    group: 'management',
+    category: 'Project Management',
+    status: 'In progress',
+    current: true,
+    image: '/images/oyu-creatives.svg',
+    summary:
+      'Project managing a Kenyan creative house of actors and dancers: building the programme charter, the team structure and a regular production rhythm.',
+    role: 'Project Manager',
+    duration: '2026 – present',
+    team: 'Actors, dancers and organisation members',
+    stack: ['Programme charter', 'Team coordination', 'Production planning', 'Bi-weekly reviews'],
+    metric: { value: '10+', label: 'productions per month (target)' },
+    demoUrl: null,
+    repoUrl: null,
+    overview: [
+      'Oyu Creatives is a Kenyan creative house made up of actors, dancers and organisation members, with a long-term aim of growing into a recognised African brand.',
+      'I manage the programme: the long-term charter, the targets, the meeting rhythm and the day-to-day coordination of the team.',
+    ],
+    responsibilities: [
+      'Wrote the long-horizon programme charter covering the whole build.',
+      'Set targets: 10+ productions a month, 80% core attendance and 70% talent retention.',
+      'Run bi-weekly team meetings so decisions and progress are reviewed regularly.',
+      'Work directly with the dancers.',
+      'Wrote the script for the first live stage production.',
+    ],
+    features: [],
+    phases: [],
+    demonstrates: ['Programme planning', 'Charter writing', 'Team coordination', 'Target setting'],
+    statusNote: 'The first live stage production has been delivered, and the programme is growing from there.',
+    problem:
+      'A young creative house made up mostly of student actors and dancers needed structure to grow from a single stage drama into a steady, professional production pipeline.',
+    approach:
+      'I wrote the long-term charter, set clear targets for production volume, attendance and retention, and set up a bi-weekly meeting rhythm.',
+    result: 'The first live production was delivered, and the charter, targets and meeting rhythm are in place.',
+    lessons: [
+      'Write the charter for the long horizon, and plan each phase in detail only when you reach it.',
+      'Clear targets for attendance and retention keep a volunteer-heavy team accountable.',
+    ],
+  },
+  {
+    slug: 'ai-assistant',
+    title: 'Personal AI Assistant',
+    group: 'software',
+    category: 'Software & AI',
+    status: 'In progress',
+    current: true,
+    image: '/images/jarvis-assistant.svg',
+    summary:
+      'A J.A.R.V.I.S.-style personal assistant with a Python backend and a dashboard, built to run on an ordinary laptop.',
+    role: 'Solo builder',
+    duration: 'Ongoing',
+    team: 'Just me',
+    stack: ['Python', 'Dashboard UI', 'Command bar', 'Quick launcher'],
+    metric: { value: '190+', label: 'built-in quick-launch links' },
+    demoUrl: '', // TODO: add a demo link or screen recording
+    repoUrl: '', // TODO: add the GitHub repository link
+    overview: [
+      'A personal assistant in the spirit of J.A.R.V.I.S., designed to run on a normal laptop with 16GB of memory. It is built skeleton-first: the interface and backend are wired together before the heavier features are added.',
+    ],
+    responsibilities: [
+      'Designed the architecture: a Python backend wired to a dashboard.',
+      'Split the interface into separate section files so each part is easy to change.',
+      'Built the quick launcher and a command bar that searches apps and links.',
+    ],
+    features: [
+      'Quick-launch dashboard with 190+ built-in links, workspaces and installed-app search.',
+      'Command bar that searches apps and everything else.',
+      'Dashboard split into separate files, so every section can be changed on its own.',
+    ],
+    planned: [
+      'Voice commands and a spoken welcome message.',
+      'Fingerprint login.',
+      'A full-featured to-do list with priorities, due dates and subtasks.',
+      'A richer wardrobe and outfit planner.',
+    ],
+    phases: [],
+    demonstrates: ['Python development', 'Systems design', 'AI-assistant design', 'Building in phases'],
+    statusNote: 'The dashboard skeleton and launcher are built. More features are being added one at a time.',
+    problem:
+      'Everyday tools (music, apps, links, to-dos) are scattered across many windows, and I wanted one assistant to talk to.',
+    approach:
+      'Start with a clean skeleton, a Python backend wired to a dashboard, then add one feature at a time.',
+    result: 'A working dashboard skeleton with 190+ built-in quick-launch links and a command bar.',
+    lessons: ['Build the skeleton first, then add features one at a time.'],
+  },
+  {
+    slug: 'afrikespace',
+    title: 'Afrikespace: African Social Media Platform',
+    group: 'management',
+    category: 'Project Management',
+    status: 'Planning stage/paused',
+    current: false,
+    image: '/images/afrikespace.svg',
+    summary:
+      'An open-source social media and video-streaming platform built in Africa for creators, communities and everyday users. I am the Project Manager, leading initiation and planning.',
+    role: 'Project Manager',
+    duration: '1 year', 
+    team: 'Open-source team',
+    stack: ['Project charter', 'WBS', 'Risk register', 'Quality planning'],
+    metric: { value: '~50%', label: 'of documentation complete' },
+    demoUrl: '', 
+    repoUrl: 'https://github.com/afrikespace', 
+    overview: [
+      'Afrikespace is an open-source social media and video-streaming platform focused on creating an African-built digital ecosystem for content creators, communities and everyday users.',
+      'My role is project management: turning a large idea into a clear charter, scope, schedule and risk plan the team can build from.',
+    ],
+    responsibilities: [
+      'Developing the project charter.',
+      'Creating the Work Breakdown Structure (WBS).',
+      'Developing the project management plan.',
+      'Preparing the risk management plan and risk register.',
+      'Coordinating project requirements and deliverables.',
+      'Supporting quality assurance planning.',
+      'Organising team discussions and project documentation.',
+    ],
+    features: [
+      'Video streaming and discovery.',
+      'Following and trending feeds.',
+      'Live streaming.',
+      'Blogs and communities.',
+      'Chat and group communication.',
+      'Marketplace.',
+      'Stories and short-form videos.',
+    ],
+    phases: [],
+    demonstrates: [
+      'Project initiation and planning',
+      'Scope definition',
+      'Risk management',
+      'Work breakdown and scheduling',
+      'Quality management',
+      'Open-source team coordination',
+    ],
+    statusNote: 'About half of the project documentation is complete.',
+    problem: '',
+    approach: '',
+    result: '',
+    lessons: [],
+  },
+  {
+    slug: 'magna-coders',
+    title: 'Magna Coders: Developer Collaboration Platform',
+    group: 'management',
+    category: 'Project Management / Product Development',
+    status: 'Open-source initiative',
+    current: false,
+    image: '/images/magna-coders.svg',
+    summary:
+      'An open-source initiative that connects developers, encourages collaboration and creates opportunities to build together. I handle project planning and coordination.',
+    role: 'Project planning and coordination',
+    duration: '1 year', 
+    team: 'Open-source community',
+    stack: ['GitHub', 'Supabase', 'Vercel', 'GitHub Actions'],
+    metric: { value: '4', label: 'roadmap phases defined' },
+    demoUrl: 'https://master.magna-frontend.pages.dev/welcome', 
+    repoUrl: 'https://github.com/MagnaCoders', 
+    overview: [
+      'Magna Coders is an open-source initiative aimed at connecting developers, encouraging collaboration and creating opportunities for developers to work together on projects.',
+      'The platform focuses on building a community where developers can showcase their skills, find collaborators and take part in software development initiatives.',
+    ],
+    responsibilities: [
+      'Developing the project roadmap.',
+      'Defining the project phases.',
+      'Coordinating project requirements and feature priorities.',
+      'Supporting GitHub repository organisation and contributor onboarding.',
+      'Planning features such as developer profiles, skill directories and collaboration hubs.',
+      'Coordinating development activities and tracking progress.',
+    ],
+    features: ['Developer profiles.', 'Skill directories.', 'Collaboration hubs.'],
+    phases: ['Foundation', 'MVP', 'Expansion', 'Ecosystem Growth'],
+    demonstrates: [
+      'Product roadmap development',
+      'Open-source project coordination',
+      'Requirements gathering',
+      'Feature prioritisation',
+      'Contributor management',
+    ],
+    statusNote: '',
+    problem: '',
+    approach: '',
+    result: '',
+    lessons: [],
+  },
+  {
+    slug: 'transport-management-system',
+    title: 'Transport Management System',
+    group: 'academic',
+    category: 'Academic Project · Computer Science',
+    status: 'Academic project',
+    current: false,
+    image: '/images/transport-management.svg',
+    summary:
+      'A transport and logistics system designed to coordinate logistics companies, drivers and customers, with live map tracking.',
+    role: 'Software developer',
+    duration: '3 months',
+    team: '1',
+    stack: ['Information systems', 'Live map tracking', 'Logistics'],
+    metric: { value: 'Live', label: 'map tracking of deliveries' },
+    demoUrl: '', // TODO
+    repoUrl: '', // TODO
+    overview: [
+      'A transport and logistics management system intended to make coordination easier between logistics companies, drivers and customers.',
+      'The project reflects an interest in building information systems that solve real operational and logistical problems.',
+    ],
+    responsibilities: [],
+    features: [
+      'Driver management.',
+      'Customer management.',
+      'Shipment management.',
+      'Live map tracking.',
+      'Transport and delivery coordination.',
+      'Additional logistics management features.',
+    ],
+    phases: [],
+    demonstrates: ['Software systems development', 'Designing information systems'],
+    statusNote: 'Python, Django', // TODO: add the technology stack and what you built
+    problem: '',
+    approach: '',
+    result: '',
+    lessons: [],
+  },
+  {
+    slug: 'agricultural-expert-system',
+    title: 'Agricultural Expert System',
+    group: 'academic',
+    category: 'Academic Project · Computer Science',
+    status: 'Academic project',
+    current: false,
+    image: '/images/agri-expert-system.svg',
+    summary: 'A fourth-year Computer Science project: an expert system for agriculture.',
+    role: 'Software developer',
+    duration: '3 months',
+    team: '1',
+    stack: ['Expert system', 'Agriculture', 'Computer Science'],
+    metric: { value: '4th year', label: 'Computer Science project' },
+    demoUrl: '', // TODO
+    repoUrl: '', // TODO
+    overview: [
+      'One of my fourth-year Computer Science projects. It applies the idea of an expert system to agriculture.',
+    ],
+    responsibilities: [],
+    features: [],
+    phases: [],
+    demonstrates: ['Software systems development'],
+    statusNote: 'Python, Django and AI', // TODO: describe what the system does, the technology used and your part
+    problem: '',
+    approach: '',
+    result: '',
+    lessons: [],
+  },
+];
+
+// What the projects demonstrate, used for the matrix on the Projects page.
+export const competencies = [
+  { name: 'Agile & Scrum', projects: ['nettoon', 'magna-coders'] },
+  { name: 'Project planning', projects: ['afrikespace', 'magna-coders', 'oyu-creatives'] },
+  { name: 'Team coordination', projects: ['nettoon', 'afrikespace', 'oyu-creatives'] },
+  { name: 'Product development', projects: ['magna-coders', 'afrikespace'] },
+  { name: 'Risk management', projects: ['afrikespace', 'nettoon'] },
+  { name: 'Stakeholder coordination', projects: ['nettoon', 'afrikespace'] },
+  {
+    name: 'Software systems development',
+    projects: ['agricultural-expert-system', 'transport-management-system', 'ai-assistant'],
+  },
+];

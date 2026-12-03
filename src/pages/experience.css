@@ -1,0 +1,87 @@
+.education__block {
+  margin-bottom: var(--space-5);
+}
+
+.education__block h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-lg);
+  color: var(--gold);
+  margin-bottom: var(--space-3);
+}
+
+.education__timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  border-left: 2px solid var(--surface-border);
+  padding-left: var(--space-3);
+}
+
+.education__item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: var(--space-3);
+}
+
+.education__period {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.education__degree {
+  font-weight: 600;
+  margin: 0 0 0.2rem;
+  color: var(--text-primary);
+}
+
+.education__school {
+  margin: 0 0 0.3rem;
+  font-size: var(--fs-sm);
+  color: var(--gold);
+}
+
+.education__notes {
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+
+.education__cert-card {
+  padding: var(--space-3);
+}
+
+.education__cert-name {
+  font-weight: 500;
+  margin: 0 0 0.3rem;
+  font-size: var(--fs-sm);
+}
+
+.education__cert-meta {
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+.education__learning-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+@media (max-width: 640px) {
+  .education__item {
+    grid-template-columns: 1fr;
+  }
+}
+
+.education__attachment {
+  padding: var(--space-3);
+  max-width: 640px;
+}

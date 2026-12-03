@@ -1,0 +1,94 @@
+/* =========================================================
+   DESIGN TOKENS — "Noir & Gold"
+   Black as the canvas, gold as the single accent of value.
+   Luxury-modern: restrained, high-contrast, metallic accent
+   used sparingly (rules, rings, highlights) rather than everywhere.
+   ========================================================= */
+
+:root {
+  --font-display: 'Fraunces', 'Georgia', serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.925rem;
+  --fs-base: 1rem;
+  --fs-md: 1.15rem;
+  --fs-lg: 1.55rem;
+  --fs-xl: 2.2rem;
+  --fs-2xl: 3rem;
+  --fs-3xl: 4.2rem;
+
+  --space-1: 0.4rem;
+  --space-2: 0.8rem;
+  --space-3: 1.6rem;
+  --space-4: 2.4rem;
+  --space-5: 4rem;
+  --space-6: 6rem;
+
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-med: 350ms;
+
+  --max-width: 1160px;
+
+  /* Gold ramp — shared across themes */
+  --gold-400: #f1d78c;
+  --gold-500: #d4af37;
+  --gold-600: #b1861f;
+  --gold-gradient: linear-gradient(120deg, #b1861f 0%, #f1d78c 50%, #d4af37 100%);
+}
+
+/* ---------- Dark theme (primary "noir" identity) ---------- */
+[data-theme='dark'] {
+  --bg: #0a0a0b;
+  --bg-elevated: #141416;
+  --bg-inset: #1b1b1e;
+  --surface-border: #2a2a2e;
+
+  --text-primary: #f4f0e6;
+  --text-secondary: #b7b2a4;
+  --text-muted: #78746a;
+
+  --gold: var(--gold-500);
+  --gold-strong: var(--gold-400);
+
+  --gradient-hero: radial-gradient(ellipse at top right, #1b1710 0%, #0a0a0b 55%, #000000 100%);
+  --gradient-line: var(--gold-gradient);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.6);
+  --shadow-gold: 0 0 0 1px rgba(212, 175, 55, 0.25);
+
+  color-scheme: dark;
+}
+
+/* ---------- Light theme (ivory paper, still gold-accented) ---------- */
+[data-theme='light'] {
+  --bg: #faf6ec;
+  --bg-elevated: #ffffff;
+  --bg-inset: #f1ead4;
+  --surface-border: #e2d7b3;
+
+  --text-primary: #17140d;
+  --text-secondary: #4c4636;
+  --text-muted: #8b826c;
+
+  --gold: var(--gold-600);
+  --gold-strong: #8f6c17;
+
+  --gradient-hero: radial-gradient(ellipse at top right, #fbf1d2 0%, #faf6ec 55%, #f4ecd6 100%);
+  --gradient-line: linear-gradient(120deg, #8f6c17 0%, #d4af37 50%, #b1861f 100%);
+
+  --shadow-sm: 0 1px 2px rgba(23, 20, 13, 0.08);
+  --shadow-md: 0 10px 30px rgba(23, 20, 13, 0.1);
+  --shadow-lg: 0 20px 60px rgba(23, 20, 13, 0.14);
+  --shadow-gold: 0 0 0 1px rgba(177, 134, 31, 0.3);
+
+  color-scheme: light;
+}

@@ -1,0 +1,89 @@
+.skills__category {
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--surface-border);
+}
+
+.skills__category:last-of-type {
+  border-bottom: none;
+}
+
+.skills__category-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.skills__category-header h2 {
+  font-size: var(--fs-xl);
+  margin: 0;
+}
+
+.skills__level-badge {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+
+.skills__level-badge--beginner {
+  opacity: 0.8;
+}
+
+.skills__rings {
+  margin-top: var(--space-4);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-3);
+  justify-items: center;
+}
+
+.skills__certs {
+  padding: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.skills__certs h3 {
+  font-size: var(--fs-md);
+  margin-bottom: var(--space-3);
+}
+
+.skills__certs ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+.skills__certs li {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+  color: var(--gold);
+}
+
+.skills__cert-name {
+  color: var(--text-primary);
+  font-weight: 500;
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+
+.skills__cert-meta {
+  color: var(--text-muted);
+  margin: 0;
+  font-size: var(--fs-xs);
+}
+
+@media (max-width: 640px) {
+  .skills__certs ul {
+    grid-template-columns: 1fr;
+  }
+}
